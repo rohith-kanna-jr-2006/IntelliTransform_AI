@@ -1,0 +1,6 @@
+streamlit>=1.37
+chromadb
+pypdf
+requests
+python-dotenv
+graphviz

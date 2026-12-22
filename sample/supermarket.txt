@@ -1,0 +1,10 @@
+# Discount Policy
+Original price: Rs 2,000
+Cost price: Rs 1,500
+Current discount: 10%
+
+# Inventory
+Stock is checked every Monday. Low stock items are reordered from the supplier.
+
+# Delivery
+Home delivery is available within the town.
